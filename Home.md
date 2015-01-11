@@ -9,12 +9,12 @@ The master Jenkins installation is http://jenkins.choderalab.org, and is hosted 
 ### conda package builds of the omnia suite
 
 #### ***`osx` builds***
-[ [project page] ](https://jenkins.choderalab.org/job/conda-omnia-release-osx-2/) [ [last build log] ](https://jenkins.choderalab.org/job/conda-omnia-release-osx-2/lastBuild/consoleFull) [![Build Status](https://jenkins.choderalab.org/job/conda-omnia-release-osx-2/badge/icon)](https://jenkins.choderalab.org/job/conda-omnia-release-osx-2/)
+[ [project page] ](https://jenkins.choderalab.org/job/conda-omnia-release-osx-2/) [ [configuration] ](https://jenkins.choderalab.org/job/conda-omnia-release-osx-2/configure) [ [last build log] ](https://jenkins.choderalab.org/job/conda-omnia-release-osx-2/lastBuild/consoleFull) [![Build Status](https://jenkins.choderalab.org/job/conda-omnia-release-osx-2/badge/icon)](https://jenkins.choderalab.org/job/conda-omnia-release-osx-2/)
 
 `osx` builds are performed on `macmini.choderalab.org`, a Mac Mini running OS X 10.9.5.  There are plans to move this to a VM to have greater control over the build environment.
 
 #### ***`linux` builds***
-[ [project page] ](https://jenkins.choderalab.org/job/conda-omnia-release-linux-vagrant/) [ [last build log] ](https://jenkins.choderalab.org/job/conda-omnia-release-linux-vagrant/lastBuild/consoleFull) [![Build Status](https://jenkins.choderalab.org/job/conda-omnia-release-linux-vagrant/badge/icon)](https://jenkins.choderalab.org/job/conda-omnia-release-linux-vagrant/)
+[ [project page] ](https://jenkins.choderalab.org/job/conda-omnia-release-linux-vagrant/) [ [configuration] ](https://jenkins.choderalab.org/job/conda-omnia-release-linux-vagrant/configure) [ [last build log] ](https://jenkins.choderalab.org/job/conda-omnia-release-linux-vagrant/lastBuild/consoleFull) [![Build Status](https://jenkins.choderalab.org/job/conda-omnia-release-linux-vagrant/badge/icon)](https://jenkins.choderalab.org/job/conda-omnia-release-linux-vagrant/)
 
 `linux` builds are performed using a [`vagrant box`](https://www.vagrantup.com) provisioned from [this set of provisioning scripts](https://github.com/omnia-md/virtual-machines/tree/master/linux) within the Omnia [`virtual-machines`](https://github.com/omnia-md/virtual-machines) repo.
 
